@@ -47,6 +47,7 @@ Pick your platform and run one command. Each installer handles [uv](https://docs
 | **macOS · Linux · WSL2** | `curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh \| bash` |
 | **Native Windows** | `irm https://open-jarvis.github.io/OpenJarvis/install.ps1 \| iex` |
 | **Desktop GUI** | Download `.exe` / `.dmg` / `.deb` / `.rpm` / `.AppImage` from the [latest release](https://github.com/open-jarvis/OpenJarvis/releases/latest) |
+| **Android** | Open the hosted web app in Chrome, then choose **Install app** or **Add to Home screen** |
 
 See our [Code signing policy](docs/code-signing.md) for Windows signing status,
 release approval, and privacy information.

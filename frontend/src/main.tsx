@@ -7,7 +7,10 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import App from './App';
 import { initApiBase } from './lib/api';
 import { initAnalytics } from './lib/analytics';
+import { registerSW } from 'virtual:pwa-register';
 import './index.css';
+
+registerSW({ immediate: true });
 
 function applyTheme() {
   try {
