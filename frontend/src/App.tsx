@@ -17,6 +17,7 @@ import { OptInModal } from './components/OptInModal';
 import { UpdateChecker } from './components/Desktop/UpdateChecker';
 import { track, hashId } from './lib/analytics';
 import { offerAnalyticsChoice } from './lib/analytics-invitation';
+import { PwaInstallPrompt } from './components/PwaInstallPrompt';
 
 export default function App() {
   const [setupDone, setSetupDone] = useState(!isTauri());
@@ -190,6 +191,7 @@ export default function App() {
 
   return (
     <>
+      <PwaInstallPrompt />
       <UpdateChecker />
       <Routes>
         <Route element={<Layout />}>
